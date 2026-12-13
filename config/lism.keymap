@@ -150,6 +150,17 @@
             bindings = <&new_macro2>;
             key-positions = <9 29>;
         };
+
+        // J + K 同時押しで完全マウスモード (Layer 5) をトグル
+        // 数字・記号レイヤーでの誤爆防止のため対象を Layer 0/1/5 に限定し、
+        // クリック応答性とタイピング誤爆防止のため timeout / require-prior-idle を調整
+        mouse_lock {
+            bindings = <&tog 5>;
+            key-positions = <16 17>;
+            layers = <0 1 5>;
+            timeout-ms = <30>;
+            require-prior-idle-ms = <150>;
+        };
     };
 
     macros {
@@ -225,14 +236,14 @@
             >;
         };
 
+        // 長時間マウス操作用のロック型レイヤー（左手・右手最下段は透過して既存操作を維持）
         layer_5 {
-            status = "reserved";
-            display-name = "Brank Layer";
+            display-name = "Mouse Lock";
             bindings = <
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans                    &kp LC(R)      &kp LC(LS(TAB))  &kp LC(TAB)  &kp LC(T)  &kp LC(W)
+&trans  &trans  &trans  &trans  &trans                    &mkp MB3       &mkp MB1         &mkp MB2     &mo 2      &to 0
+&trans  &trans  &trans  &trans  &trans                    &kp LC(LS(T))  &mkp MB4         &mkp MB5     &mo 2      &kp LEFT_SHIFT
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans         &trans           &trans       &trans     &trans
             >;
         };
 

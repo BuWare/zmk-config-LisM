@@ -3,6 +3,18 @@ parse_config:
     '&sys_reset': Reset
     '&bootloader': Boot
     '&caps_word': Caps Word
+    '&mkp MB1': LCLK
+    '&mkp MB2': RCLK
+    '&mkp MB3': MCLK
+    '&mkp MB4': Back
+    '&mkp MB5': Fwd
+    '&to 0': {t: Unlock, h: to Base}
+    '&kp LC(R)': Reload
+    '&kp LC(LS(TAB))': Prev Tab
+    '&kp LC(TAB)': Next Tab
+    '&kp LC(T)': New Tab
+    '&kp LC(W)': Close Tab
+    '&kp LC(LS(T))': Reopen Tab
 
   zmk_keycode_map:
     # Symbols
@@ -48,4 +60,7 @@ parse_config:
 draw_config:
   dark_mode: auto
   glyph_tap_size: 18
+  # レイヤー上のキー表示とコンボが重ならないようコンボ図を分離描画する
+  separate_combo_diagrams: true
+  combo_diagrams_scale: 2
   footer_text: 'LisM KEYMAPS | Created with keymap-drawer' 

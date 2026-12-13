@@ -41,8 +41,8 @@ layers:
   - {t: ENTER, h: Number Layer}
   - Sft+Gui+4
   - TAB
-  - '&mkp MB2'
-  - '&mkp MB1'
+  - RCLK
+  - LCLK
   Mouse Layer:
   - ''
   - ''
@@ -60,8 +60,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&mkp MB1'
-  - '&mkp MB2'
+  - LCLK
+  - RCLK
   - Number Layer
   - ''
   - ''
@@ -85,7 +85,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&mkp MB1'
+  - LCLK
   Number Layer:
   - TAB
   - F2
@@ -215,6 +215,49 @@ layers:
   - ''
   - ''
   - Boot
+  Mouse Lock:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Reload
+  - Prev Tab
+  - Next Tab
+  - New Tab
+  - Close Tab
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - MCLK
+  - LCLK
+  - RCLK
+  - Number Layer
+  - {t: Unlock, h: to Base}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Reopen Tab
+  - Back
+  - Fwd
+  - Number Layer
+  - LEFT SHIFT
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
 combos:
 - p: [18, 19]
   k: ENTER
@@ -224,3 +267,6 @@ combos:
   k: Device Layer
 - p: [9, 29]
   k: '&new_macro2'
+- p: [16, 17]
+  k: {t: Mouse Lock, h: toggle}
+  l: [Default Layer, Mouse Layer, Mouse Lock]
